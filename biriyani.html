@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>biriyani</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body >
+        <div id="validateForm" style="text-align: center; margin-top: 40px;">
+
+        <h1 style="text-align: center; font-size: 50px;">Varieties of biriyani</h1>
+        <div class="container" id="validateForm">
+        <div class="item" onclick="validateForm(this)" data-name="veg-biriyani" data-price="$100" data-image="Vegetablebiriyani.jpg" >
+        <img src="Vegetablebiriyani.jpg" alt="vegetable biriyani">
+        <div class="caption">Vegetable biriyani</div>
+        </div>
+        <div class="item" onclick="validateForm(this)" data-name="Egg-biriyani" data-price="$120" data-image="EggBiryani.jpg">
+        <img src="EggBiryani.jpg" alt="Egg biriyani">
+    <div class="caption">Egg biriyani</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="Mutton-biriyani" data-price="$200" data-image="MuttonBiryani.jpg">
+        <img src="MuttonBiryani.jpg" alt="mutton biriyani">
+        <div class="caption">Mutton biriyani</div>
+        </div>
+        <div class="item" onclick="validateForm(this)" data-name="Fish-biriyani" data-price="$250" data-image="fishbiriyani.jpg">
+        <img src="fishbiriyani.jpg" alt="fish biriyani">
+    <div class="caption">Fish biriyani</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="Hyderabad-biriyani" data-price="$220" data-image="HyderabadichickenBiryani.jpg">
+        <img src="HyderabadichickenBiryani.jpg" alt="Chicken biriyani">
+        <div class="caption">Hyderbad chicken biriyani</div>
+        </div>
+        <div class="item">
+        <img src="biriyaniindex.png" alt="chicken biriyani">
+    <div class="caption">chicken biriyani</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="Plain-biriyani" data-price="$80" data-image="plainbiriyani.jpg">
+        <img src="plainbiriyani.jpg" alt="plain biriyani">
+        <div class="caption">plain biriyani</div>
+        </div>
+        <div class="item" onclick="validateForm(this)" data-name="Paneer-biriyani" data-price="$180" data-image="PaneerBiryani.webp">
+        <img src="PaneerBiryani.webp" alt="paneer biriyani">
+    <div class="caption">Paneer biriyani</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="Mushroom-biriyani" data-price="$120" data-image="mushroombiriyani.jpg">
+        <img src="mushroombiriyani.jpg" alt="mushroom biriyani">
+        <div class="caption">mushroom biriyani</div>
+        </div>
+        </div>
+        </div>
+        <script>
+    function validateForm(element){
+        const name=element.getAttribute("data-name");
+        const price=element.getAttribute("data-price");
+        const img=element.getAttribute("data-image");
+
+       document.getElementById("validateForm").innerHTML = `
+        <h2>You selected: ${name}</h2>
+        <p>Price: ${price}</p>      
+     <img src="${img}" alt="${name}" style="width: 250px; height: 250px;"><br/>
+<br/>
+     <button class="btn" style="height:50px ; width:200px; background-color:lightgreen" onclick="alert('order placed')"> place order </button>
+
+      `;
+    }
+   </script>
+   <style>
+    .btn:hover{
+        background-color: aqua;
+        font-style: italic;
+        border: 10px;
+        font-size: 20px;
+    }
+   </style>
+    </body>
+</html>

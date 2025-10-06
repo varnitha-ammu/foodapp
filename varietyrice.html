@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>variety rice</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div id="validateForm" style="text-align: center; margin-top: 40px;">
+        <h1 style="text-align: center;">Variety of rices</h1>
+        <div class="container" id="validateForm">
+            <div class="item" onclick="validateForm(this)" data-name="curdrice" data-price="$30" data-img="curd.jpg">
+                <img src="curd.jpg" alt="curd rice">
+                <div class="caption">curd rice</div>
+            </div>
+        <div class="item" onclick="validateForm(this)" data-name="beetroot rice" data-price="60" data-img="betrootrice.jpeg">
+            <img src="betrootrice.jpeg" alt="beetroot rice">
+            <div class="caption"> beetroot rice</div>
+        </div>
+        <div class="item" onclick="validateForm(this)" data-name="cabbage rice" data-price="$50" data-img="cabbagerice.jpg">
+            <img src="cabbagerice.jpg" alt="cabbage rice">
+            <div class="caption">cabbage rice</div>
+        </div>
+         <div class="item" onclick="validateForm(this)" data-name="carrot rice" data-price="$30" data-img="carrotrice.jpeg">
+            <img src="carrotrice.jpeg" alt="carrot rice">
+            <div class="caption">carrot rice</div>
+        </div>
+         <div class="item" onclick="validateForm(this)" data-name="coconut rice" data-price="$30" data-img="coconutrice.jpg">
+            <img src="coconutrice.jpg" alt="coconut rice">
+            <div class="caption">coconut rice</div>
+        </div>
+         <div class="item" onclick="validateForm(this)" data-name="lemon rice" data-price="$40" data-img="lemonrice.jpg">
+            <img src="lemonrice.jpg" alt="lemon rice">
+            <div class="caption">lemon rice</div>
+        </div>
+         <div class="item" onclick="validateForm(this)" data-name="potato rice" data-price="$60" data-img="potatorice.jpeg">
+            <img src="potatorice.jpeg" alt="potato rice">
+            <div class="caption">potato rice</div>
+        </div>
+         <div class="item" onclick="validateForm(this)" data-name="sambar rice" data-price="$70" data-img="sambarrice.jpeg">
+            <img src="sambarrice.jpeg" alt="sambar rice">
+            <div class="caption">sambar rice</div>
+        </div>
+         <div class="item" onclick="validateForm(this)" data-name="Tomato rice" data-price="$30" data-img="TomatoRice.jpg">
+            <img src="TomatoRice.jpg" alt="Tomato rice">
+            <div class="caption">Tomato rice</div>
+        </div>
+         <div class="item" onclick="validateForm(this)" data-name="Tamarind rice" data-price="$60" data-img="tamarindrice.jpg">
+            <img src="tamarindrice.jpg" alt="tamarind rice">
+            <div class="caption">tamarind rice</div>
+        </div>
+        
+        </div>
+    </div>    
+    </body>
+    <script>
+        function validateForm(element){
+            const name=element.getAttribute("data-name");
+            const price=element.getAttribute("data-price");
+            const image=element.getAttribute("data-img");
+            document.getElementById("validateForm").innerHTML=`
+            <h1> you selected : ${name}</h1>
+            <h2> price of it is : ${price}</h2>
+            <img src="${image}" alt="${name}" style="width:300px; height: 300px;"></br></br>
+            <button style="width:200px; height : 70px ;background-color:lightgreen; font-weight:bold"  onclick="alert('order placed')">place order</button>
+            </br>
+            </br>
+            <a href="varietyrice.html"><button>back</button></a>`
+        }
+    </script>
+
+</html>

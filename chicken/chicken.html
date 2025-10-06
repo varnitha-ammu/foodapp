@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Varieties of Cake</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="mainContainer" style="text-align: center; margin-top: 40px;">
+        <h1 style="text-align: center;">Variety of Cake</h1>
+        <div class="container">
+            <div class="item" onclick="validateForm(this)" data-name="chicken65" data-price="$70" data-img="65.jpg">
+                <img src="65.jpg" alt="chicken 65">
+                <div class="caption">chicken 65</div>
+            </div>
+            <div class="item" onclick="validateForm(this)" data-name="chicken burger" data-price="$60" data-img="burger.jpg">
+                <img src="burger.jpg" alt="chicken burger">
+                <div class="caption">chicken burger</div>
+            </div>
+            <div class="item" onclick="validateForm(this)" data-name="butter chicken" data-price="$50" data-img="butter.jpg">
+                <img src="butter.jpg" alt="butter chicken">
+                <div class="caption">butter chicken</div>
+            </div>
+            <div class="item" onclick="validateForm(this)" data-name="Black Curran" data-price="$30" data-img="cakeblackcurran.jpg">
+                <img src="cakeblackcurran.jpg" alt="black curran">
+                <div class="caption">Black Curran</div>
+            </div>
+            <div class="item" onclick="validateForm(this)" data-name="Black Forest" data-price="$30" data-img="cakeblackforest.jpg">
+                <img src="cakeblackforest.jpg" alt="black forest">
+                <div class="caption">Black Forest</div>
+            </div>
+            <div class="item" onclick="validateForm(this)" data-name="Butter Scotch" data-price="$40" data-img="cakebutterscotch.jpg">
+                <img src="cakebutterscotch.jpg" alt="butter scotch">
+                <div class="caption">Butter Scotch</div>
+            </div>
+            <div class="item" onclick="validateForm(this)" data-name="Cheese Cake" data-price="$60" data-img="cakecheese.jpg">
+                <img src="cakecheese.jpg" alt="cheese cake">
+                <div class="caption">Cheese Cake</div>
+            </div>
+            <div class="item" onclick="validateForm(this)" data-name="Chocolate" data-price="$70" data-img="cakechocolate.webp">
+                <img src="cakechocolate.webp" alt="chocolate">
+                <div class="caption">Chocolate</div>
+            </div>
+            <div class="item" onclick="validateForm(this)" data-name="Chocotruffle" data-price="$30" data-img="cakechocotruffle.jpg">
+                <img src="cakechocotruffle.jpg" alt="chocotruffle">
+                <div class="caption">Chocotruffle</div>
+            </div>
+            <div class="item" onclick="validateForm(this)" data-name="Coconut" data-price="$60" data-img="cakecoconut.webp">
+                <img src="cakecoconut.webp" alt="coconut">
+                <div class="caption">Coconut</div>
+            </div>
+            <div class="item" onclick="validateForm(this)" data-name="Coffee" data-price="$60" data-img="cakecoffee.jpg">
+                <img src="cakecoffee.jpg" alt="coffee">
+                <div class="caption">Coffee</div>
+            </div>
+            <div class="item" onclick="validateForm(this)" data-name="Cupcake" data-price="$60" data-img="cakecup.jpg">
+                <img src="cakecup.jpg" alt="cupcake">
+                <div class="caption">Cupcake</div>
+            </div>
+            <div class="item" onclick="validateForm(this)" data-name="Fruit" data-price="$60" data-img="cakefruit.jpg">
+                <img src="cakefruit.jpg" alt="fruit">
+                <div class="caption">Fruit</div>
+            </div>
+            <div class="item" onclick="validateForm(this)" data-name="Ice Cream" data-price="$60" data-img="cakeicecream.jpg">
+                <img src="cakeicecream.jpg" alt="ice cream">
+                <div class="caption">Ice Cream</div>
+            </div>
+            <div class="item" onclick="validateForm(this)" data-name="Lemon" data-price="$60" data-img="cakelemon.jpg">
+                <img src="cakelemon.jpg" alt="lemon">
+                <div class="caption">Lemon</div>
+            </div>
+            <div class="item" onclick="validateForm(this)" data-name="Pineapple" data-price="$60" data-img="cakepineapple.webp">
+                <img src="cakepineapple.webp" alt="pineapple">
+                <div class="caption">Pineapple</div>
+            </div>
+            <div class="item" onclick="validateForm(this)" data-name="Rainbow" data-price="$60" data-img="cakerainbowwebp.webp">
+                <img src="cakerainbowwebp.webp" alt="rainbow">
+                <div class="caption">Rainbow</div>
+            </div>
+            <div class="item" onclick="validateForm(this)" data-name="Sponge" data-price="$60" data-img="cakesponge.webp">
+                <img src="cakesponge.webp" alt="sponge">
+                <div class="caption">Sponge</div>
+            </div>
+            <div class="item" onclick="validateForm(this)" data-name="Strawberry" data-price="$60" data-img="cakestrawberry.jpg">
+                <img src="cakestrawberry.jpg" alt="strawberry">
+                <div class="caption">Strawberry</div>
+            </div>
+            <div class="item" onclick="validateForm(this)" data-name="Vanilla" data-price="$60" data-img="cakevanilla.jpg">
+                <img src="cakevanilla.jpg" alt="vanilla">
+                <div class="caption">Vanilla</div>
+            </div>
+            <div class="item" onclick="validateForm(this)" data-name="Tea" data-price="$60" data-img="caketea.jpg">
+                <img src="caketea.jpg" alt="tea">
+                <div class="caption">Tea</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function validateForm(element) {
+            const name = element.getAttribute("data-name");
+            const price = element.getAttribute("data-price");
+            const image = element.getAttribute("data-img");
+
+            document.getElementById("mainContainer").innerHTML = `
+                <h1>You selected: ${name}</h1>
+                <h2>Price of it is: ${price}</h2>
+                <img src="${image}" alt="${name}" style="width:300px; height: 300px;"><br><br>
+                <button style="width:200px; height:70px; background-color:lightgreen; font-weight:bold" onclick="alert('Order placed')">Place Order</button>
+                <br><br>
+                <a href="varietyrice.html"><button>Back</button></a>
+            `;
+        }
+    </script>
+    <style>
+        .container{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    gap:40px;
+    flex-wrap: wrap; 
+    padding: 20px;
+}
+.item img{
+    width: 400px;
+    height: 400px;
+    border-radius: 10px;
+}
+.item{
+    text-align: center;
+   /* margin-bottom: 40px;*/
+}
+.caption{
+    font-size: 25px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+    </style>
+</body>
+</html>

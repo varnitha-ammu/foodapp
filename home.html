@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>    <title>
+        Foodapp
+    </title>
+    </head>
+<body style="background-image:url('bg.jpg'); background-repeat: no-repeat; background-size: cover; background-attachment: fixed;"><center>
+    <h1 style="margin-top: 50px; color: hsl(145, 59%, 35%);"><b>One cannot think well, love well, sleep well, if one has not dined well</b></h1>
+  <br/>
+  <br/>
+  <br/>
+  <br/><br/>
+   <form onsubmit= "return validateForm()" style="padding: 50px";>
+    <label style=" font-size:40px ;text-align: center; padding-right: 60px; font-weight: bold;">Name</label>
+ <input id="name" name="message" style="width:300px; height:25px;" placeholder="type your name here..."></input><br/>
+<br/>
+<label style=" font-size:40px ;text-align: center; padding-right: 20px; font-weight: bold;">Address</label>
+<textarea id="address" name="address" style="width:300px; height:50px;" placeholder="Tye your address here"></textarea>
+<br/>
+<br/>
+  <button type="submit" style="height: 50px;width:100px; background-color: rgb(97, 211, 97);">Submit</button>
+   </form>
+   
+  </center>
+   <script>
+    function validateForm(){
+        const n=document.getElementById("name").value=="\n";
+        const a=document.getElementById("address").value.trim();
+        if(n===""||a===""){
+            alert("please fill all the fields");
+            return false;
+        }
+        window.location.href="index.html";
+        return false;
+    }
+   </script>
+
+</body>
+</html>

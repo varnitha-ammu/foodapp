@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tiffin</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body >
+        <div id="validateForm" style="text-align: center; margin-top: 40px;">
+
+        <h1 style="text-align: center; font-size: 50px;">Varieties of Tiffin</h1>
+        <div class="container" id="validateForm">
+        <div class="item" onclick="validateForm(this)" data-name="Appam" data-price="$100" data-image="tifappam.jpg" >
+        <img src="tifappam.jpg" alt="appam">
+        <div class="caption">appam</div>
+        </div>
+        <div class="item" onclick="validateForm(this)" data-name="chapathi" data-price="$120" data-image="tifchapathi.jpg">
+        <img src="tifchappathi.jpg" alt="chapathi">
+    <div class="caption">chapathi</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="idli" data-price="$200" data-image="tifidli.jpg">
+        <img src="tifidli.jpg" alt="idli">
+        <div class="caption">idli</div>
+        </div>
+        <div class="item" onclick="validateForm(this)" data-name="ravaidli" data-price="$250" data-image="tifravaidli.jpg">
+        <img src="tifravaidli.jpg" alt="ravaidli">
+    <div class="caption">ravaidli</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="ragiidli" data-price="$220" data-image="tifragiidli.jpg">
+        <img src="tifragiidli.jpg".jpg" alt="ragiidli">
+        <div class="caption">ragiidli</div>
+        </div>
+
+        <div class="item"  onclick="validateForm(this)" data-name="kulipanniyaram" data-price="$220" data-image="tifkulipanniyaram.jpg">
+        <img src="tifkulipanniyaram.jpg" alt="kulipanniyaram">
+    <div class="caption">kulipanniyaram</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="ragi panniyaram" data-price="$80" data-image="tifpanraagi.jpg">
+        <img src="tifpanraagi.jpg" alt="raagi panniyaram">
+        <div class="caption">raagi panniyaram</div>
+        </div>
+        <div class="item" onclick="validateForm(this)" data-name="sweet panniyaram" data-price="$180" data-image="tifpansweet.jpg">
+        <img src="tifpansweet.jpg" alt="sweet panniyaram">
+    <div class="caption">sweet panniyaram</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="vegetable panniyaram" data-price="$120" data-image="tifpanveg.jpg">
+        <img src="tifpanveg.jpg" alt="vegetable panniyaram">
+        <div class="caption">vegetable panniyaram</div>
+        </div>
+      <div class="item"  onclick="validateForm(this)" data-name="parotta" data-price="$220" data-image="tifparotta.jpg">
+        <img src="tifparotta.jpg" alt="parotta">
+    <div class="caption">parotta</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="chilli parotta" data-price="$80" data-image="tifparchilli.jpg">
+        <img src="tifparchilli.jpg" alt="chilli parotta">
+        <div class="caption">chilli parotta</div>
+        </div>
+        <div class="item" onclick="validateForm(this)" data-name="kothu parotta" data-price="$180" data-image="tifparkothu.jpg">
+        <img src="tifparkothu.jpg" alt="kothu parotta">
+    <div class="caption">kothu parotta</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="Aloo parotta" data-price="$180" data-image="tifparaloo.jpg">
+        <img src="tifparallo.jpg" alt="allo parotta">
+    <div class="caption">Allo parotta</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="pongal" data-price="$120" data-image="tifpongal.jpg">
+        <img src="tifpongal.jpg" alt="pongal">
+        <div class="caption">pongal</div>
+        </div>
+         <div class="item" onclick="validateForm(this)" data-name="poori" data-price="$180" data-image="tifpoori.jpg">
+        <img src="tifpoori.jpg" alt="poori">
+    <div class="caption">poori</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="semiya" data-price="$180" data-image="tifsemiya.jpg">
+        <img src="tifsemiya.jpg" alt="semiya">
+    <div class="caption">semiya</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="Sandhagai" data-price="$180" data-image="tifsevai.jpg">
+        <img src="tifsevai.jpg" alt="sandhagai">
+    <div class="caption">Sandhagai</div>    
+    </div>
+    
+    </div>
+        </div>
+        <script>
+    function validateForm(element){
+        const name=element.getAttribute("data-name");
+        const price=element.getAttribute("data-price");
+        const img=element.getAttribute("data-image");
+
+       document.getElementById("validateForm").innerHTML = `
+        <h2>You selected: ${name}</h2>
+        <p>Price: ${price}</p>      
+     <img src="${img}" alt="${name}" style="width: 250px; height: 250px;"><br/>
+<br/>
+     <button class="btn" style="height:50px ; width:200px; background-color:lightgreen" onclick="alert('order placed')"> place order </button>
+
+      `;
+    }
+   </script>
+   <style>
+    .btn:hover{
+        background-color: aqua;
+        font-style: italic;
+        border: 10px;
+        font-size: 20px;
+    }
+   </style>
+    </body>
+</html>

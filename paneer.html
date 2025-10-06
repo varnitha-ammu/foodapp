@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tiffin</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body >
+        <div id="validateForm" style="text-align: center; margin-top: 40px;">
+
+        <h1 style="text-align: center; font-size: 50px;">paneer variety dishes</h1>
+        <div class="container" id="validateForm">
+        <div class="item" onclick="validateForm(this)" data-name="paneer65" data-price="$100" data-image="paneer65.jpg" >
+        <img src="paneer65.jpg" alt="paneer65">
+        <div class="caption">paneer65</div>
+        </div>
+        <div class="item" onclick="validateForm(this)" data-name="paneer bhurji" data-price="$120" data-image="paneerbhurji.jpg">
+        <img src="paneerbhurji.jpg" alt="paneer bhurji">
+    <div class="caption">paneer bhurji</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="paneer chilli" data-price="$200" data-image="paneerchilli.jpg">
+        <img src="paneerchilli.jpg" alt="paneer chilli">
+        <div class="caption">paneer chilli</div>
+        </div>
+        <div class="item" onclick="validateForm(this)" data-name="cutlet" data-price="$250" data-image="paneercutlet.jpg">
+        <img src="paneercutlet.jpg" alt="cutlet">
+    <div class="caption">paneer cutlet</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="kadai paneer" data-price="$220" data-image="paneerkadai.jpg">
+        <img src="paneerkadai.jpg" alt="kadai paneer">
+        <div class="caption">kadai paneer</div>
+        </div>
+
+        <div class="item"  onclick="validateForm(this)" data-name="paneer kofta" data-price="$220" data-image="paneerkofta.jpg">
+        <img src="paneerkofta.jpg" alt="paneer kofta">
+    <div class="caption">paneer kofta</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="paneer lollipop" data-price="$80" data-image="paneerlollipop.jpg">
+        <img src="paneerlollipop.jpg" alt="paneer lollipop">
+        <div class="caption">paneer lollipop</div>
+        </div>
+        <div class="item" onclick="validateForm(this)" data-name="paneer manchurian" data-price="$180" data-image="paneermanchurian.jpg">
+        <img src="paneermanchurian.jpg" alt="paneer manchurian">
+    <div class="caption">paneer manchurian</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="paneer butter masala" data-price="$120" data-image="paneermasala.jpg">
+        <img src="paneermasala.jpg" alt="paneer butter masala">
+        <div class="caption">paneer butter masala</div>
+        </div>
+      <div class="item"  onclick="validateForm(this)" data-name="paneer pakora" data-price="$220" data-image="paneerpakora.jpg">
+        <img src="paneerpakora.jpg" alt="paneer pakora">
+    <div class="caption">paneer pakora</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="palak paneer" data-price="$80" data-image="paneerpalak.jpg">
+        <img src="paneerpalak.jpg" alt="palak paneer">
+        <div class="caption">palak paneer</div>
+        </div>
+        <div class="item" onclick="validateForm(this)" data-name="paneer pasta" data-price="$180" data-image="paneerpasta.jpg">
+        <img src="paneerpasta.jpg" alt="paneer pasta">
+    <div class="caption">paneer pasta</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="paneer pizza" data-price="$180" data-image="paneerpizza.jpg">
+        <img src="paneerpizza.jpg" alt="paneer pizza">
+    <div class="caption">paneer pizza</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="paneer pulao" data-price="$120" data-image="paneerpulao.jpg">
+        <img src="paneerpulao.jpg" alt="paneer pulao">
+        <div class="caption">paneer pulao</div>
+        </div>
+         <div class="item" onclick="validateForm(this)" data-name="paneer sandwich" data-price="$180" data-image="paneersandwich.jpg">
+        <img src="paneersandwich.jpg" alt="paneer sandwich">
+    <div class="caption">paneer sandwich</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="paneer scheswan rice" data-price="$180" data-image="paneerscheswanrice.jpg">
+        <img src="paneerscheswanrice.jpg" alt="paneer scheswan rice">
+    <div class="caption">paneer scheswan rice</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="Shahi paneer" data-price="$180" data-image="paneershahi.jpg">
+        <img src="paneershahi.jpg" alt="shahi paneer">
+    <div class="caption">Shahi paneer</div>    
+    </div>
+
+    <div class="item" onclick="validateForm(this)" data-name="paneer tandoori" data-price="$180" data-image="paneertandoori.jpg">
+        <img src="paneertandoori.jpg" alt="tandoori paneer">
+    <div class="caption">Tandoori paneer</div>    
+    </div>
+
+    <div class="item" onclick="validateForm(this)" data-name="paneer tikka" data-price="$180" data-image="paneertikka.jpg">
+        <img src="paneertikka.jpg" alt="tikka paneer">
+    <div class="caption">paneer tikka</div>    
+    </div>
+    
+    </div>
+        </div>
+        <script>
+    function validateForm(element){
+        const name=element.getAttribute("data-name");
+        const price=element.getAttribute("data-price");
+        const img=element.getAttribute("data-image");
+
+       document.getElementById("validateForm").innerHTML = `
+        <h2>You selected: ${name}</h2>
+        <p>Price: ${price}</p>      
+     <img src="${img}" alt="${name}" style="width: 250px; height: 250px;"><br/>
+<br/>
+     <button class="btn" style="height:50px ; width:200px; background-color:lightgreen" onclick="alert('order placed')"> place order </button>
+
+      `;
+    }
+   </script>
+   <style>
+    .btn:hover{
+        background-color: aqua;
+        font-style: italic;
+        border: 10px;
+        font-size: 20px;
+    }
+   </style>
+    </body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>varieties of dosa</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div id="validateForm" style="text-align: center; margin-top: 40px;">
+        <h1 style="text-align: center;">Variety of dosa</h1>
+        <div class="container" id="validateForm">
+            <div class="item" onclick="validateForm(this)" data-name="adaidosa" data-price="$70" data-img="adaidosa.jpeg">
+                <img src="adaidosa.jpeg" alt="adai dosa">
+                <div class="caption">adai dosa</div>
+            </div>
+        <div class="item" onclick="validateForm(this)" data-name="carrot doda" data-price="60" data-img="carrotdosa.jpeg">
+            <img src="carrotdosa.jpeg" alt="beetroot rice">
+            <div class="caption"> carrot dosa</div>
+        </div>
+        <div class="item" onclick="validateForm(this)" data-name="plain dosa" data-price="$50" data-img="dosa.png">
+            <img src="dosa.png" alt="plain dosa">
+            <div class="caption">plain dosa</div>
+        </div>
+         <div class="item" onclick="validateForm(this)" data-name="ghee dosa" data-price="$30" data-img="gheedosa.jpeg">
+            <img src="gheedosa.jpeg" alt="ghee dosa">
+            <div class="caption">Ghee dosa</div>
+        </div>
+         <div class="item" onclick="validateForm(this)" data-name="Gothumai dosa" data-price="$30" data-img="gothumadosa.jpeg">
+            <img src="gothumadosa.jpeg" alt="gothumadosa">
+            <div class="caption">gothuma dosa</div>
+        </div>
+         <div class="item" onclick="validateForm(this)" data-name="kaara dosa" data-price="$40" data-img="kaaradosa.jpg">
+            <img src="kaaradosa.jpeg" alt="kaaradosa">
+            <div class="caption">kaaradosa</div>
+        </div>
+         <div class="item" onclick="validateForm(this)" data-name="masala dosa" data-price="$60" data-img="masaladosa.jpeg">
+            <img src="mintdosa.jpeg" alt="masala dosa">
+            <div class="caption">masala dosa</div>
+        </div>
+         <div class="item" onclick="validateForm(this)" data-name="mint dosa" data-price="$70" data-img="mintdosa.jpeg">
+            <img src="mintdosa.jpeg" alt="mintdosa">
+            <div class="caption">sambar rice</div>
+        </div>
+         <div class="item" onclick="validateForm(this)" data-name="neerdosa" data-price="$30" data-img="neerdosa.jpeg">
+            <img src="neerdosa.jpeg" alt="neerdosa">
+            <div class="caption">neer dosa</div>
+        </div>
+         <div class="item" onclick="validateForm(this)" data-name="onion dosa" data-price="$60" data-img="oniondosa.webp">
+            <img src="oniondosa.webp" alt="onion dosa">
+            <div class="caption">onion dosa</div>
+        </div>
+         <div class="item" onclick="validateForm(this)" data-name="podi dosa" data-price="$60" data-img="podidosa.jpeg">
+            <img src="podidosa.jpeg" alt="podi dosa">
+            <div class="caption">podi dosa</div>
+        </div>
+        
+        </div>
+    </div>    
+    </body>
+    <script>
+        function validateForm(element){
+            const name=element.getAttribute("data-name");
+            const price=element.getAttribute("data-price");
+            const image=element.getAttribute("data-img");
+            document.getElementById("validateForm").innerHTML=`
+            <h1> you selected : ${name}</h1>
+            <h2> price of it is : ${price}</h2>
+            <img src="${image}" alt="${name}" style="width:300px; height: 300px;"></br></br>
+            <button style="width:200px; height : 70px ;background-color:lightgreen; font-weight:bold"  onclick="alert('order placed')">place order</button>
+            </br>
+            </br>
+            <a href="varietyrice.html"><button>back</button></a>`
+        }
+    </script>
+
+</html>

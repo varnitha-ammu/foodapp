@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>biriyani</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body >
+        <div id="validateForm" style="text-align: center; margin-top: 40px;">
+
+        <h1 style="text-align: center; font-size: 50px;">Varieties of pastries</h1>
+        <div class="container" id="validateForm">
+        <div class="item" onclick="validateForm(this)" data-name="applepie" data-price="$100" data-image="pasapplepie.jpg" >
+        <img src="pasapplepie.jpg" alt="applepie">
+        <div class="caption">applepie</div>
+        </div>
+        <div class="item" onclick="validateForm(this)" data-name="bakalava" data-price="$120" data-image="pasbaklava.jpg">
+        <img src="pasbaklava.jpg" alt="bakalava">
+    <div class="caption">bakalava</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="cannoli" data-price="$200" data-image="pascannoli.jpg">
+        <img src="pascannoli.jpg" alt="cannoli">
+        <div class="caption">cannoli</div>
+        </div>
+        <div class="item" onclick="validateForm(this)" data-name="choux" data-price="$250" data-image="paschoux.jpg">
+        <img src="paschoux.jpg" alt="choux">
+    <div class="caption">choux</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="scones" data-price="$220" data-image="pascones.jpg">
+        <img src="pascones.jpg" alt="scones">
+        <div class="caption">scones</div>
+        </div>
+
+        <div class="item"  onclick="validateForm(this)" data-name="croissants" data-price="$220" data-image="pascroissants.jpg">
+        <img src="pascroissants.jpg" alt="croissants">
+    <div class="caption">croissants</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="filo" data-price="$80" data-image="pasfilo.jpg">
+        <img src="pasfilo.jpg" alt="filo">
+        <div class="caption">filo</div>
+        </div>
+        <div class="item" onclick="validateForm(this)" data-name="macrons" data-price="$180" data-image="pasmacron.jpg">
+        <img src="pasmacaron.jpg" alt="macrons">
+    <div class="caption">macrons</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="Muffins" data-price="$120" data-image="pasmuffins.jpg">
+        <img src="pasmuffins.jpg" alt="muffins">
+        <div class="caption">muffins</div>
+        </div>
+      <div class="item"  onclick="validateForm(this)" data-name="puffs" data-price="$220" data-image="paspuff.jpg">
+        <img src="paspuff.jpg" alt="puff">
+    <div class="caption">puff</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="shortcrust" data-price="$80" data-image="passhortcrust.jpg">
+        <img src="passhortcrust.jpg" alt="shortcrust">
+        <div class="caption">shortcrust</div>
+        </div>
+        <div class="item" onclick="validateForm(this)" data-name="tarts" data-price="$180" data-image="pastarts.jpg">
+        <img src="pastarts.jpg" alt="macrons">
+    <div class="caption">tarts</div>    
+    </div>
+     <div class="item" onclick="validateForm(this)" data-name="tiramisu" data-price="$120" data-image="pastiramisu.webp">
+        <img src="pastiramisu.webp" alt="tiramisu">
+        <div class="caption">tiramisu</div>
+        </div>
+        
+    
+    </div>
+        </div>
+        <script>
+    function validateForm(element){
+        const name=element.getAttribute("data-name");
+        const price=element.getAttribute("data-price");
+        const img=element.getAttribute("data-image");
+
+       document.getElementById("validateForm").innerHTML = `
+        <h2>You selected: ${name}</h2>
+        <p>Price: ${price}</p>      
+     <img src="${img}" alt="${name}" style="width: 250px; height: 250px;"><br/>
+<br/>
+     <button class="btn" style="height:50px ; width:200px; background-color:lightgreen" onclick="alert('order placed')"> place order </button>
+
+      `;
+    }
+   </script>
+   <style>
+    .btn:hover{
+        background-color: aqua;
+        font-style: italic;
+        border: 10px;
+        font-size: 20px;
+    }
+   </style>
+    </body>
+</html>

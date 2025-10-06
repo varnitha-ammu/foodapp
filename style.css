@@ -1,0 +1,22 @@
+.container{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    gap:40px;
+    flex-wrap: wrap; 
+    padding: 20px;
+}
+.item img{
+    width: 400px;
+    height: 400px;
+    border-radius: 10px;
+}
+.item{
+    text-align: center;
+   /* margin-bottom: 40px;*/
+}
+.caption{
+    font-size: 25px;
+    margin-top: 10px;
+    font-weight: bold;
+}
